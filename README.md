@@ -78,6 +78,4 @@ Please follow TWSE's terms of use when using the data.
 ## License
 
 MIT
-## License
 
-MIT
